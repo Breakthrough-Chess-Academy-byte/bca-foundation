@@ -1,0 +1,24 @@
+{
+  "name": "repo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.mjs",
+    "build": "esbuild app.jsx --bundle --minify --outfile=public/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@supabase/supabase-js": "^2.121.0",
+    "chess.js": "^0.10.3",
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "private": "true"
+}
